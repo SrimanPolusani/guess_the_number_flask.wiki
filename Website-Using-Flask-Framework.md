@@ -6,7 +6,7 @@ This course project is built with Flask framework to manage the routing and http
 * Backend: Python 3
 
 # Code
-1.
+1. server_one.py
 ```Python
 from flask import Flask
 import random
